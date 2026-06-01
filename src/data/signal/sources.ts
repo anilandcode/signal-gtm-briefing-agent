@@ -1,0 +1,166 @@
+import type { SourceRecord } from "./types";
+
+export const harborloopSources: SourceRecord[] = [
+  {
+    id: "web-001",
+    accountId: "harborloop",
+    type: "web",
+    title: "HarborLoop Manufacturing — Company Homepage",
+    date: "2025-05-01",
+    freshness: "current",
+    excerpt:
+      "HarborLoop Manufacturing delivers end-to-end logistics and supply chain services to mid-market industrial customers. Our platform integrates order management, fleet coordination, and customer communications into a single operational workspace. We are modernizing how industrial companies run their back-office operations.",
+    url: "https://harborloop.example.com",
+    synthetic: true,
+    confidence: "high",
+  },
+  {
+    id: "web-002",
+    accountId: "harborloop",
+    type: "web",
+    title: "HarborLoop — Operations Modernization Page",
+    date: "2025-04-15",
+    freshness: "current",
+    excerpt:
+      "Our operations team is focused on reducing manual handoffs across account management and freight coordination. We have begun piloting workflow automation for routine customer status updates and are evaluating vendors that can help standardize our internal escalation process.",
+    url: "https://harborloop.example.com/operations",
+    synthetic: true,
+    confidence: "high",
+  },
+  {
+    id: "web-003",
+    accountId: "harborloop",
+    type: "job_signal",
+    title: "Job Post: Operations Automation Engineer (Active)",
+    date: "2025-05-18",
+    freshness: "current",
+    excerpt:
+      "HarborLoop is hiring an Operations Automation Engineer to design and implement workflow automation across our support and account management functions. Ideal candidate has experience with process automation platforms, API integrations, and cross-functional operations. This role will work closely with our VP of Operations and Customer Success leadership.",
+    url: "https://harborloop.example.com/careers/ops-automation",
+    synthetic: true,
+    confidence: "high",
+  },
+  {
+    id: "web-004",
+    accountId: "harborloop",
+    type: "news_signal",
+    title: "HarborLoop Blog: Raising the Bar on Customer Experience",
+    date: "2025-04-28",
+    freshness: "current",
+    excerpt:
+      "We recently completed an internal audit of our customer touchpoints. The audit revealed that account handoffs between operations and support teams were causing delays that frustrated customers. We are investing in better tooling to surface account risk earlier and resolve issues before customers escalate.",
+    url: "https://harborloop.example.com/blog/cx-investment",
+    synthetic: true,
+    confidence: "medium",
+  },
+  {
+    id: "crm-001",
+    accountId: "harborloop",
+    type: "crm",
+    title: "CRM: Prior Discovery Call Note — Q4 2024",
+    date: "2024-11-12",
+    freshness: "current",
+    excerpt:
+      "Spoke with Marcus Chen, Director of Operations. He flagged two recurring pain points: (1) manual account handoffs between ops and support were causing customer churn, and (2) they had no visibility into which accounts were at risk before escalations happened. He was receptive to seeing operational AI use cases but was cautious about vendor promises. Budget cycle opens Q1 2025.",
+    synthetic: true,
+    confidence: "medium",
+  },
+  {
+    id: "crm-002",
+    accountId: "harborloop",
+    type: "crm",
+    title: "CRM: Account Owner Qualification Note",
+    date: "2025-03-05",
+    freshness: "current",
+    excerpt:
+      "Account owner note from Sarah Okonkwo: HarborLoop fits our ICP well. They are mid-market, operations-heavy, and modernizing. Decision authority sits with VP of Operations (James Whitfield) and Head of Customer Success (Priya Nair). IT involvement expected for any platform evaluation. They are not actively in a buying cycle but operational pain is real and documented.",
+    synthetic: true,
+    confidence: "high",
+  },
+  {
+    id: "crm-003",
+    accountId: "harborloop",
+    type: "crm",
+    title: "CRM: Stale Opportunity Note — Q3 2024 (Expired)",
+    date: "2024-08-20",
+    freshness: "stale",
+    excerpt:
+      "Opportunity created after trade show contact. Deal marked inactive after no follow-up for 60 days. Note: POC at the time was Lisa Torres, who has since left the company. Pricing was flagged as a blocker — they were comparing against a lower-cost point solution. This record is over 9 months old and may not reflect current buying context.",
+    synthetic: true,
+    confidence: "low",
+  },
+  {
+    id: "crm-004",
+    accountId: "harborloop",
+    type: "crm",
+    title: "CRM: Lost-Deal Reason — Q3 2024",
+    date: "2024-09-14",
+    freshness: "stale",
+    excerpt:
+      "Deal lost to a lower-cost competitor. Primary objection: our platform was perceived as enterprise-priced for a mid-market buyer. Secondary: the evaluation process stalled when Lisa Torres departed. Recommend repositioning for smaller initial scope to reduce risk perception if re-engaging.",
+    synthetic: true,
+    confidence: "medium",
+  },
+  {
+    id: "sup-001",
+    accountId: "harborloop",
+    type: "support",
+    title: "Support Trend Summary — Q1 2025",
+    date: "2025-04-02",
+    freshness: "current",
+    excerpt:
+      "Based on aggregated support ticket analysis: HarborLoop's top support category is 'account status visibility' — customers asking for updates their ops team could not answer quickly. Second highest category is 'escalation delay' — tickets waiting on internal handoff. Average resolution time for escalations is 2.4x longer than peer accounts of similar size.",
+    synthetic: true,
+    confidence: "medium",
+  },
+  {
+    id: "sup-002",
+    accountId: "harborloop",
+    type: "support",
+    title: "Support Escalation Summary: Manual Handoff Delays",
+    date: "2025-04-20",
+    freshness: "current",
+    excerpt:
+      "Escalation pattern identified across Q1 2025: 68% of escalated tickets at HarborLoop involved a manual handoff delay of more than 4 hours. Root cause appears to be that account ownership data in their system is not surfaced to support agents at ticket creation time. This is a high-confidence pain signal tied directly to operational tooling gaps.",
+    synthetic: true,
+    confidence: "high",
+  },
+  {
+    id: "int-001",
+    accountId: "harborloop",
+    type: "internal_note",
+    title: "Internal Strategy Note: Manufacturing Vertical Playbook",
+    date: "2025-02-10",
+    freshness: "current",
+    excerpt:
+      "For manufacturing and industrial logistics accounts at HarborLoop's stage (50–250 employees, modernizing operations), our strongest entry point is operational AI for support triage and account-risk visibility. Do not lead with AI transformation messaging. Lead with specific operational pain — manual handoffs, escalation delays, invisible account risk. These buyers respond to operational ROI, not AI hype.",
+    synthetic: true,
+    confidence: "high",
+  },
+  {
+    id: "int-002",
+    accountId: "harborloop",
+    type: "internal_note",
+    title: "Delivery Capability Note: Ops AI for Mid-Market",
+    date: "2025-03-01",
+    freshness: "current",
+    excerpt:
+      "Our team can deliver operational AI systems at HarborLoop's scale within a standard engagement. Key deliverables: support triage classification, account-risk visibility dashboard, and automated escalation routing. Estimated 8–12 week delivery. No dependency on their replacing existing CRM. Integration-first approach is appropriate given their IT constraint. Reference: similar delivery at FreightBase LLC (Q4 2024).",
+    synthetic: true,
+    confidence: "high",
+  },
+  {
+    id: "meet-001",
+    accountId: "harborloop",
+    type: "meeting",
+    title: "Partner Intro Call Recap — August 2024 (Stale)",
+    date: "2024-08-05",
+    freshness: "stale",
+    excerpt:
+      "Intro call facilitated by mutual partner contact. Marcus Chen (Director, Ops) and Lisa Torres (now departed) attended. HarborLoop expressed interest in automation concepts but was not ready to evaluate vendors. Lisa Torres was the internal champion at the time; her departure may have stalled internal momentum. No follow-up was booked. This note is 10 months old — treat with caution.",
+    synthetic: true,
+    confidence: "medium",
+  },
+];
+
+export const allSources = harborloopSources;

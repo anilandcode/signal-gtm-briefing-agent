@@ -1,26 +1,80 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-surface: #FAFAF8;
+  --color-surface-card: #FFFFFF;
+  --color-border: #E5E3DE;
+  --color-border-strong: #C9C7C0;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-text-primary: #1A1A18;
+  --color-text-secondary: #5C5B57;
+  --color-text-caption: #8C8B85;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-signal-blue: #1B4FD8;
+  --color-signal-blue-lt: #EEF2FF;
+  --color-signal-blue-hover: #1640B0;
+
+  --color-status-ready-text: #166534;
+  --color-status-ready-bg: #F0FDF4;
+  --color-status-review-text: #92400E;
+  --color-status-review-bg: #FFFBEB;
+  --color-status-missing-text: #1E3A5F;
+  --color-status-missing-bg: #EFF6FF;
+  --color-status-blocked-text: #7F1D1D;
+  --color-status-blocked-bg: #FEF2F2;
+
+  --color-evidence-supports: #15803D;
+  --color-evidence-weak: #A16207;
+  --color-evidence-assumption: #6B21A8;
+  --color-evidence-missing: #B91C1C;
+
+  --color-freshness-current: #15803D;
+  --color-freshness-stale: #B45309;
+  --color-freshness-unknown: #6B7280;
+
+  --color-warn-bg: #FFFBEB;
+  --color-warn-border: #FDE68A;
+  --color-warn-text: #92400E;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FAFAF8;
+  color: #1A1A18;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+@layer components {
+  .chip-citation {
+    display: inline-flex;
+    align-items: center;
+    background-color: #EEF2FF;
+    color: #1B4FD8;
+    border-radius: 3px;
+    padding: 1px 6px;
+    font-size: 0.7rem;
+    font-family: var(--font-geist-mono), monospace;
+    font-weight: 500;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .chip-citation:hover {
+    background-color: #E0E7FF;
+  }
+
+  .card-section {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E3DE;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.04);
+  }
+
+  .banner-synthetic {
+    background-color: #FFFBEB;
+    border-bottom: 1px solid #FDE68A;
+    color: #92400E;
+    font-size: 0.75rem;
+    padding: 6px 16px;
+    text-align: center;
+  }
 }
